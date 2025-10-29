@@ -27,7 +27,7 @@ The project is divided into two main directories:
 
 1. Clone the repository:
 \`\`\`bash
-git clone https://github.com/yourusername/alumni-connect.git
+git clone https://github.com/yamini-yam/alumni-connect.git
 cd alumni-connect
 \`\`\`
 
@@ -97,6 +97,8 @@ npm start
 - `POST /api/messages` - Send a message
 - `GET /api/messages/unread` - Get count of unread messages
 
-## License
+## Author
 
-This project is licensed under the MIT License.
+Yamini R
+
+📧 Contact: yaminirameshkumar94@gmail.com
